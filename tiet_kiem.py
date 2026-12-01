@@ -1,9 +1,4 @@
-"""Tính số tháng để đạt mục tiêu "Heo đất" trên ví MoMo."""
-
-
 def months_to_goal(balance, goal, monthly):
-    # Số tháng góp thêm monthly đồng mỗi tháng để số dư balance đạt ít nhất goal.
-    # Đã đủ thì 0 tháng. monthly không dương thì không bao giờ đạt: trả về None.
     if balance >= goal:
         return 0
     if monthly <= 0:
